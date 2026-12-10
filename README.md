@@ -59,7 +59,18 @@ Settings: black hole mass, Doppler (physical or softened), disk on or off, disk 
 
 ## Run it
 
-It is one self-contained HTML file with no build step and no dependencies. Open `index.html` in a browser that supports WebGL 2, or serve the folder with any static server. The fonts load from Google Fonts; everything else is inline.
+There is no build step and there are no dependencies: `index.html` holds the page and styles, and `app.js` holds the renderer, shaders, physics and sound. Serve the folder with any static server and open it in a browser that supports WebGL 2:
+
+```sh
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
+
+The fonts load from Google Fonts; everything else is in the repository.
+
+## Security
+
+The page is static, collects nothing, and locks itself down with a Content Security Policy. See [SECURITY.md](SECURITY.md) for details and for how to report a problem privately.
 
 ## References
 
